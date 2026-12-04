@@ -1,5 +1,23 @@
 <div align="center">
 
+# 🎆🐍 NEW: Snake-NeRF code is released! 🐍🎆
+
+### Our follow-up work, **Tile and Slide: A New Framework for Scaling NeRF** (ICCV 2025 Workshops), now has its official code release 🎉
+
+👉 **[github.com/Ellimac0/Snake-NeRF](https://github.com/Ellimac0/Snake-NeRF)** 👈
+
+🐍✨ Kilometre-scale satellite NeRF, with a tile-and-slide strategy to scale memory usage ✨🐍
+
+[<a href="https://openaccess.thecvf.com/content/ICCV2025W/3D-VAST/papers/Billouard_Tile_and_Slide__A_New_Framework_for_Scaling_NeRF_ICCVW_2025_paper.pdf"><strong>Paper</strong></a>]
+[<a href="https://arxiv.org/abs/2507.01631"><strong>ArXiv</strong></a>]
+[<a href="https://github.com/Ellimac0/Snake-NeRF"><strong>Code</strong></a>]
+
+</div>
+
+---
+
+<div align="center">
+
 # SAT-NGP
 
 
